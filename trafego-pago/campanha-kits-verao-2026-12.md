@@ -29,6 +29,8 @@ Regras de público:
 - Mantenha os interesses como **sugestão**: deixe ativo o "Advantage+ público", e o Meta amplia se achar gente melhor.
 - **Exclua** do conjunto A o público do D, para os conjuntos não disputarem as mesmas pessoas.
 
+**Versão Feed 4:5 (1080×1350):** [Canva "Kits verão - Qual o seu verão" 4:5](https://www.canva.com/d/b_Negf2j0UZU2qc), gerada em 17/12 pelo Redimensionar automático. Os Kits 01 e 02 estão prontos. Capa, Kit 03, Kit 04 e Kit 05 precisam de ajuste manual (ver o checklist).
+
 **Posicionamentos:** Advantage+, mas confira a prévia do Feed. As artes são 9:16 e no Feed o Meta corta em 4:5, o que pode cortar o "De R$" ou o selo. Se cortar, use o Canva (Redimensionar) para gerar uma versão em 1080×1350 e suba as duas no mesmo anúncio. O Meta escolhe a versão certa por posicionamento.
 
 ## Textos dos anúncios
@@ -55,6 +57,11 @@ Rodapé legal: no texto principal, cabe só em "Ver mais". Nas artes ele já apa
 "Condição especial de 16/12 a 24/12/2026, para os produtos selecionados, nos valores do kit. Parcelamento em até 3x sem juros no cartão de crédito, pelo valor à vista. Fotos ilustrativas."
 
 ## Antes de publicar (checklist)
+- [ ] Ajustar a versão 4:5:
+  - Capa: o título está coberto pela faixa laranja, e o texto de baixo saiu na ordem errada ("e divide…" está acima de "Pela 1ª vez…").
+  - Kit 02: conferir se o texto legal ainda aparece abaixo do preço.
+  - Kit 03: o texto legal ficou atrás da caixa de preço.
+  - Kits 04 e 05: a etiqueta do preço ficou em cima do título "Você leva tudo isso".
 - [ ] Na capa, corrigir "Pela 1º vez" para **"1ª"**. Em todas as páginas, corrigir "valores validos" para **"válidos"**.
 - [ ] Confirmar que é mesmo a primeira vez que a Taquetti oferece essa condição. Se não for, trocar "inédita"/"1ª vez" por "condição especial".
 - [ ] WhatsApp Business conectado à Página e ao Instagram (Configurações da Página > Contas vinculadas).
