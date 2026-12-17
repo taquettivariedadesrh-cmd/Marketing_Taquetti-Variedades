@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central de Marketing — Taquetti Variedades</title>
+<style>
+  :root{
+    --amarelo:#fff43b; --amarelo-claro:#fffbc4; --azul:#073d9b; --azul-esc:#052c72;
+    --vermelho:#e3262e; --verde:#1a8a4a; --texto:#1f1f1f; --suave:#6b6b6b;
+    --fundo:#fafaf7; --card:#fff; --borda:#ecebe4; --raio:16px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--texto);background:var(--fundo)}
+  header{background:linear-gradient(180deg,var(--amarelo) 0%,var(--amarelo-claro) 100%);padding:24px 32px 28px}
+  .topo{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .topo img{height:48px}
+  h1{font-size:28px;margin:4px 0 0;color:var(--azul);letter-spacing:-.5px}
+  .ola{font-size:13px;color:var(--azul-esc);opacity:.8}
+  .resumo{margin:10px 0 0;font-size:14px;color:var(--azul-esc)}
+  .resumo b{color:var(--azul)}
+  select{margin-left:auto;padding:8px 12px;border-radius:999px;border:1px solid var(--azul);background:#fff;color:var(--azul);font-weight:600}
+  nav{display:flex;gap:6px;padding:0 32px;background:#fff;border-bottom:1px solid var(--borda);position:sticky;top:0;z-index:5;overflow-x:auto}
+  nav button{border:0;background:none;padding:14px 14px;font-weight:600;color:var(--suave);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
+  nav button.on{color:var(--azul);border-color:var(--azul)}
+  main{padding:24px 32px 48px;max-width:1280px;margin:auto}
+  section{display:none} section.on{display:block}
+  h2{font-size:16px;margin:28px 0 12px} h2 small{font-weight:400;color:var(--suave);font-size:12px;margin-left:8px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .card{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:18px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+  .kpi .rot{font-size:12px;color:var(--suave);display:flex;align-items:center;gap:10px}
+  .ico{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:18px;color:#fff;flex:none}
+  .kpi .val{font-size:28px;font-weight:800;margin:10px 0 2px;font-variant-numeric:tabular-nums}
+  .var{font-size:12px;font-weight:700} .up{color:var(--verde)} .down{color:var(--vermelho)}
+  .sub{font-size:12px;color:var(--suave)}
+  .bar{height:8px;border-radius:99px;background:#eee;overflow:hidden;margin-top:8px;display:flex}
+  .bar i{display:block;height:100%}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--borda)} th{font-size:11px;color:var(--suave);text-transform:uppercase;letter-spacing:.4px}
+  td.n{text-align:right;font-variant-numeric:tabular-nums}
+  .tag{display:inline-block;padding:2px 8px;border-radius:99px;font-size:11px;font-weight:700;background:#eef2fb;color:var(--azul)}
+  .ana h3{margin:0 0 10px;font-size:14px;display:flex;gap:8px;align-items:center}
+  .ana ul{margin:0;padding-left:18px;font-size:13px;line-height:1.55} .ana li{margin-bottom:6px}
+  .kanban{display:grid;grid-template-columns:repeat(5,minmax(200px,1fr));gap:12px;overflow-x:auto}
+  .col{background:#f2f1ea;border-radius:14px;padding:10px;min-height:120px}
+  .col h4{margin:4px 6px 10px;font-size:12px;text-transform:uppercase;color:var(--suave);display:flex;justify-content:space-between}
+  .dem{background:#fff;border-radius:10px;padding:10px;margin-bottom:8px;border-left:4px solid var(--azul);font-size:13px}
+  .dem .meta{display:flex;gap:6px;margin-top:6px;font-size:11px;color:var(--suave);flex-wrap:wrap}
+  .P1{border-color:var(--vermelho)} .P2{border-color:#f39c12} .P3{border-color:var(--azul)} .P4{border-color:#aaa}
+  .pri{font-weight:800} .pri.P1{color:var(--vermelho)} .pri.P2{color:#c77700} .pri.P3{color:var(--azul)} .pri.P4{color:#888}
+  .meta-row{margin-bottom:14px;font-size:13px} .meta-row .bar i{background:var(--azul)}
+  footer{font-size:12px;color:var(--suave);text-align:center;padding:16px}
+  @media(max-width:700px){header,main{padding-left:16px;padding-right:16px} nav{padding:0 8px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="topo">
+    <img src="../marca/logo-taquetti.png" alt="Taquetti Variedades" onerror="this.style.display='none'">
+    <div>
+      <div class="ola">Central de Marketing · Instagram · Facebook · TikTok</div>
+      <h1>Métricas e crescimento das redes</h1>
+    </div>
+    <select id="periodo" aria-label="Período"></select>
+  </div>
+  <p class="resumo" id="resumo"></p>
+</header>
+<nav>
+  <button class="on" data-s="metricas">📊 Métricas</button>
+  <button data-s="analise">🧠 Análise estratégica</button>
+  <button data-s="demandas">✅ Demandas</button>
+  <button data-s="metas">🎯 Metas</button>
+</nav>
+<main>
+  <section id="metricas" class="on">
+    <div class="grid" id="kpis"></div>
+    <h2>Quem está vendo <small>seguidores × não seguidores</small></h2>
+    <div class="grid" id="mix"></div>
+    <h2>Posts do período <small>ordenados por visualizações · engajamento = (curtidas+coment.+compart.) ÷ views</small></h2>
+    <div class="card" style="overflow-x:auto"><table id="posts"></table></div>
+  </section>
+  <section id="analise"><div class="grid" id="ana"></div></section>
+  <section id="demandas">
+    <h2 style="margin-top:0">Quadro de demandas <small>P1 urgente+impacto · P2 impacto · P3 rotina · P4 ideia</small></h2>
+    <div class="kanban" id="kanban"></div>
+  </section>
+  <section id="metas"><div class="card" id="metasBox"></div></section>
+</main>
+<footer id="rodape"></footer>
+
+<script src="dados.js"></script>
+<script>
+const D = window.TQ, $ = s => document.querySelector(s);
+const fmt = n => n == null ? "—" : Number(n).toLocaleString("pt-BR");
+const brl = n => Number(n).toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const v = x => x == null ? "" : `<span class="var ${x>=0?'up':'down'}">${x>=0?'↑':'↓'} ${Math.abs(x).toLocaleString('pt-BR')}%</span>`;
+
+D.periodos.forEach((p,i)=> $("#periodo").insertAdjacentHTML("beforeend",`<option value="${i}">${p.rotulo}</option>`));
+$("#periodo").onchange = e => render(D.periodos[e.target.value]);
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button,section").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on"); $("#"+b.dataset.s).classList.add("on");
+});
+
+function kpi(ico,cor,rot,val,varr,sub){
+  return `<div class="card kpi"><div class="rot"><span class="ico" style="background:${cor}">${ico}</span>${rot}</div>
+  <div class="val">${val}</div>${v(varr)} <span class="sub">${sub||""}</span></div>`;
+}
+function render(p){
+  const ig = p.instagram, saldo = ig.novosSeguidores - ig.deixaramDeSeguir;
+  $("#resumo").innerHTML = `No período, <b>${fmt(ig.novosSeguidores)}</b> pessoas começaram a seguir e <b>${fmt(ig.deixaramDeSeguir)}</b> deixaram de seguir. `+
+    `O conteúdo foi visto <b>${fmt(ig.visualizacoes)}</b> vezes por <b>${fmt(ig.alcance)}</b> contas.`;
+  $("#kpis").innerHTML =
+    kpi("👁","#073d9b","Visualizações (IG)",fmt(ig.visualizacoes),ig.visualizacoesVar,"vs. período anterior")+
+    kpi("👥","#5b6ee1","Contas alcançadas",fmt(ig.alcance),ig.alcanceVar,"visualizadores únicos")+
+    kpi("➕","#e1306c","Novos seguidores",fmt(ig.novosSeguidores),ig.novosSeguidoresVar)+
+    kpi("➖","#f08a24","Deixaram de seguir",fmt(ig.deixaramDeSeguir),ig.deixaramDeSeguirVar)+
+    kpi("📈","#1a8a4a","Saldo",(saldo>=0?"+":"")+fmt(saldo),null,"novos menos perdidos")+
+    kpi("🏠","#8e44ad","Visitas ao perfil",fmt(ig.visitasPerfil),ig.visitasPerfilVar)+
+    kpi("💬","#e3262e","Interações",fmt(ig.interacoes),ig.interacoesVar,"curtidas, coment., salvos, compart.")+
+    (p.anuncios ? kpi("📣","#052c72","Anúncios",brl(p.anuncios.investimento),null,
+      `${fmt(p.anuncios.visualizacoes)} views · CPM ${brl(p.anuncios.investimento/p.anuncios.visualizacoes*1000)}`) : "");
+  const mixCard = (t,a,b) => `<div class="card"><div class="sub">${t}</div>
+    <div class="bar"><i style="width:${a}%;background:var(--azul)"></i><i style="width:${b}%;background:var(--amarelo)"></i></div>
+    <div class="sub" style="margin-top:6px">Seguidores <b>${String(a).replace(".",",")}%</b> · Não seguidores <b>${String(b).replace(".",",")}%</b></div></div>`;
+  $("#mix").innerHTML = mixCard("Visualizações",ig.pctViewsSeguidores,ig.pctViewsNaoSeguidores)+
+                        mixCard("Interações",ig.pctInteracoesSeguidores,ig.pctInteracoesNaoSeguidores);
+  const posts = [...(p.posts||[])].sort((a,b)=>b.views-a.views);
+  $("#posts").innerHTML = `<tr><th>#</th><th>Post</th><th>Pilar</th><th>Data</th><th class="n">Views</th><th class="n">Curt.</th><th class="n">Coment.</th><th class="n">Compart.</th><th class="n">Engaj.</th></tr>`+
+    posts.map((x,i)=>{const e=x.views?((x.curtidas+x.comentarios+x.compart)/x.views*100):0;
+      return `<tr><td>${i+1}º</td><td>${x.titulo} <span class="tag">${x.tipo}</span></td><td>${x.pilar||""}</td><td>${x.data}</td>
+      <td class="n">${fmt(x.views)}</td><td class="n">${x.curtidas}</td><td class="n">${x.comentarios}</td><td class="n">${x.compart}</td>
+      <td class="n"><b class="${e>=3?'up':'down'}">${e.toFixed(1).replace('.',',')}%</b></td></tr>`}).join("");
+  const bloco = (ico,t,arr,cor) => `<div class="card ana" style="border-top:4px solid ${cor}"><h3>${ico} ${t}</h3><ul>${arr.map(x=>`<li>${x}</li>`).join("")}</ul></div>`;
+  $("#ana").innerHTML = bloco("✅","O que funcionou",p.analise.funcionou,"var(--verde)")+
+                        bloco("⚠️","O que precisa melhorar",p.analise.melhorar,"#f08a24")+
+                        bloco("🚀","O que fazer no próximo mês",p.analise.proximoMes,"var(--azul)");
+  $("#rodape").textContent = `Fonte: ${p.fonte} · Dados atualizados em ${D.atualizadoEm.split('-').reverse().join('/')}`;
+}
+const cols = [["backlog","Backlog"],["afazer","A fazer"],["produzindo","Produzindo"],["revisao","Revisão"],["publicado","Publicado"]];
+$("#kanban").innerHTML = cols.map(([k,t])=>{
+  const it = D.demandas.filter(d=>d.status===k).sort((a,b)=>a.prioridade.localeCompare(b.prioridade)||a.prazo.localeCompare(b.prazo));
+  return `<div class="col"><h4>${t}<span>${it.length}</span></h4>${it.map(d=>`<div class="dem ${d.prioridade}">${d.titulo}
+    <div class="meta"><span class="pri ${d.prioridade}">${d.prioridade}</span><span>· ${d.area}</span><span>· até ${d.prazo.split('-').reverse().slice(0,2).join('/')}</span>${d.resp?`<span>· ${d.resp}</span>`:""}</div></div>`).join("")}</div>`;
+}).join("");
+$("#metasBox").innerHTML = "<h2 style='margin-top:0'>Metas do trimestre</h2>"+D.metas.map(m=>{
+  const pct = Math.min(100, m.atual/m.alvo*100);
+  return `<div class="meta-row"><b>${m.nome}</b> — ${fmt(m.atual)} de ${fmt(m.alvo)} <span class="sub">(${pct.toFixed(0)}%)</span><div class="bar"><i style="width:${pct}%"></i></div></div>`;
+}).join("");
+render(D.periodos[0]);
+</script>
+</body>
+</html>
