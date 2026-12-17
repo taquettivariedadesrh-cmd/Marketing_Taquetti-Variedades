@@ -24,7 +24,7 @@ Site/tema da loja fica em outro repositório (Site_Taquetti-Variedades).
 |---|---|
 | `marca/` | posicionamento, linguagem (tom de voz), pilares, identidade visual, logo |
 | `estrategia/` | plano de crescimento 90 dias |
-| `calendario/` | calendários editoriais por mês |
+| `calendario/` | calendários editoriais por mês; `posts/` com os posts prontos |
 | `trafego-pago/` | estratégia Meta Ads |
 | `metricas/` | análises mensais + `exports/` (CSV do Meta) |
 | `concorrentes/` | tabela de concorrentes e referências |

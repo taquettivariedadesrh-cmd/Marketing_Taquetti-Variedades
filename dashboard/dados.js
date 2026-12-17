@@ -67,6 +67,7 @@ window.TQ = {
     { id: 7, titulo: "TikTok: repostar Reels 3x/semana (hoje 605 seguidores, 91 vídeos, ≈12 curtidas/vídeo)", area: "TikTok", prioridade: "P2", status: "backlog", prazo: "2027-01-10", resp: "" },
     { id: 8, titulo: "Exportar CSV de conteúdo do Meta Business (dez) para metricas/exports/", area: "Métricas", prioridade: "P2", status: "afazer", prazo: "2026-12-22", resp: "" },
     { id: 9, titulo: "Volta às aulas / organização (jan) — pauta e produtos", area: "Conteúdo", prioridade: "P3", status: "backlog", prazo: "2027-01-15", resp: "" },
+    { id: 11, titulo: "Publicar 6 posts de verão (calendario/posts/2026-12-verao.md) — confirmar parcelas e validade", area: "Conteúdo", prioridade: "P1", status: "revisao", prazo: "2026-12-18", resp: "" },
     { id: 10, titulo: "Público personalizado: engajou com IG 90 dias + lista de clientes", area: "Tráfego", prioridade: "P3", status: "backlog", prazo: "2027-01-05", resp: "" }
   ],
 
