@@ -16,7 +16,7 @@
 | 01 Praia em família | R$ 870,00 | R$ 121,00 | R$ 749,00 | R$ 249,66 | 3x R$ 249,67 soma R$ 749,01. Rótulo "guarda-sol articulado" → o kit leva **Bagum** + saca-areia (sem rótulo) |
 | 02 Praia prática | R$ 496,00 | R$ 98,10 | R$ 397,90 | R$ 132,63 | 3x R$ 132,64 soma R$ 397,92 |
 | 03 Clube em casa | R$ 2.266,00 | R$ 567,00 | R$ 1.699,00 | R$ 566,33 | 3x R$ 566,34 soma R$ 1.699,02 |
-| 04 Pé na areia | R$ 1.416,90 | R$ 367,00 | **R$ 1.049,90** | R$ 349,96 | O Canva mostra 3 valores: R$ 1.049,00 (Por), R$ 1.049,90 (De − desconto) e R$ 1.049,91 (3x 349,97). Unificar |
+| 04 Pé na areia | R$ 1.416,90 | R$ 367,00 | **R$ 1.049,90** | R$ 349,96 | ✅ Confirmado R$ 1.049,90 (17/12). No Canva: trocar "Por R$ 1.049,00" (2 lugares) por R$ 1.049,90 e 3x R$ 349,97 por **R$ 349,96**. Na legenda do briefing, trocar R$ 1.049,91 por R$ 1.049,90 |
 | 05 Churrasco de verão | R$ 1.681,00 | R$ 442,01 | R$ 1.238,99 | R$ 412,99 | 3x R$ 413,00 soma R$ 1.239,00. Ou arredondar o kit para R$ 1.239,00 (desconto R$ 442,00) |
 
 A planilha `Kits_Verao_Consolidado.xlsx` ficou desatualizada nos kits 01, 02, 04 e 05. O "De" precisa ser o preço praticado (CDC arts. 30, 31 e 37): guarde o comprovante dos preços cheios.

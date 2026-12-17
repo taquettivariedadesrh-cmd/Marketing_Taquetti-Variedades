@@ -1,4 +1,5 @@
-/* Campanha "Qual é o seu verão?" — fonte oficial: briefing-campanhas-dez-2026.md (nomes, ordem, preço final, condição)
+/* Kit 04 confirmado pela usuária: R$ 1.049,90 à vista (17/12).
+   Campanha "Qual é o seu verão?" — fonte oficial: briefing-campanhas-dez-2026.md (nomes, ordem, preço final, condição)
    Preços "De"/"Por" e desconto: Canva da usuária (ajustados por ela em 17/12 — valem sobre a planilha de 14/12). À VISTA, até 3x sem juros.
    Validade: 16/12 a 24/12/2026. quantidade: preencher com o estoque real ([PENDENTE]). */
 window.KITS = {
