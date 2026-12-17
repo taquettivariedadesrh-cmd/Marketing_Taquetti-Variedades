@@ -69,6 +69,7 @@ window.TQ = {
     { id: 9, titulo: "Volta às aulas / organização (jan) — pauta e produtos", area: "Conteúdo", prioridade: "P3", status: "backlog", prazo: "2027-01-15", resp: "" },
     { id: 11, titulo: "Publicar 6 posts de verão (calendario/posts/2026-12-verao.md) — confirmar parcelas e validade", area: "Conteúdo", prioridade: "P1", status: "revisao", prazo: "2026-12-18", resp: "" },
     { id: 12, titulo: "Kits Verão (Natal): corrigir preços 'De' no Canva e publicar até 24/12", area: "Campanha", prioridade: "P1", status: "produzindo", prazo: "2026-12-18", resp: "" },
+    { id: 13, titulo: "Analisar 7 referências de conteúdo (Lojas Móveis Linhares, Leroy Merlin, Dalla, Espedito do Beco, Redecon, Soldamaq, Loja do Mecânico): aguardando prints", area: "Concorrentes", prioridade: "P3", status: "backlog", prazo: "2027-01-08", resp: "" },
     { id: 10, titulo: "Público personalizado: engajou com IG 90 dias + lista de clientes", area: "Tráfego", prioridade: "P3", status: "backlog", prazo: "2027-01-05", resp: "" }
   ],
 

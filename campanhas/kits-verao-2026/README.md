@@ -9,6 +9,7 @@
 | `artes/` | PNGs prontos: capa + 5 kits, em feed (1080x1350) e stories (1080x1920) |
 | `fotos/` | Coloque `kit-01.png` … `kit-05.png` (PNG recortado) e rode o render de novo |
 | Canva da usuária | "Kits verão - Qual o seu verão" (6 páginas, stories 1080x1920) |
+| Canva sugerido (Claude, 17/12) | [Qual é o seu verão? – Taquetti Variedades](https://www.canva.com/d/Y_PF44T78l_C1h5): capa e 5 kits com os preços oficiais, a lista de produtos, o preço à vista em destaque, o selo de economia e espaço para a foto do kit |
 
 ## Preços oficiais (Canva da usuária, ajustados em 17/12 — valem sobre a planilha de 14/12)
 | Kit | De | Desconto | Por (à vista) | 3x sem juros (não pode passar do à vista) | Ajuste necessário no Canva |
