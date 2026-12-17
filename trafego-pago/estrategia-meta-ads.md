@@ -8,7 +8,7 @@
 ## Estrutura recomendada (R$ 20/dia ≈ R$ 600/mês)
 | Campanha | Objetivo Meta | Público | Orçamento | Criativo |
 |---|---|---|---|---|
-| 1. Verão na Taquetti | Engajamento → **Mensagens (WhatsApp)** | Raio 15–25 km da loja, 18–65+, Advantage+ | R$ 10/dia | Reels de guarda-sol, piscina, cadeiras, caixa térmica com preço+parcela |
+| 1. Verão na Taquetti | Engajamento → **Mensagens (WhatsApp)** | Raio 15–25 km de Linhares-ES, 18–65+, Advantage+ | R$ 10/dia | Reels de guarda-sol, piscina, cadeiras, caixa térmica com preço+parcela |
 | 2. Taquetti pra Empresa | Mensagens (WhatsApp) | Raio 30–50 km; interesses: restaurantes, construção, agricultura, pequenas empresas; cargos donos/gestores | R$ 6/dia | Carrossel "atendemos CNPJ" + cozinha industrial / obra / agro |
 | 3. Remarketing | Tráfego → site (loja.taquettivariedades.com.br) ou Mensagens | Engajou com IG/FB 60 dias + visitou o site 30 dias (Pixel Nuvemshop) | R$ 4/dia | Ofertas da semana, "ainda pensando?" |
 | (sempre) Crescimento | Reconhecimento → **Visitas ao perfil** | Raio 15 km, público amplo | R$ 5/dia (fase 3) | Melhor Reels orgânico da semana |

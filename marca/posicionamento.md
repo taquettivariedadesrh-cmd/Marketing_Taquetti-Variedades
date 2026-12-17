@@ -4,6 +4,7 @@
 **"Tem na Taquetti."** — a loja onde a casa, o lazer, a obra, o campo e a empresa encontram o que precisam, num lugar só, com atendimento de quem conhece o produto.
 
 ## Quem somos
+Loja em **Linhares-ES** com **mais de 25 mil itens** (bio atual: "Tem de tudo!"). Telefone: (27) 3264-7500.
 Loja de variedades de grande sortimento (≈990 categorias na loja virtual): máquinas, ferramentas, agrícola, tubos e conexões, construção (argamassas, telhas, tijolos), jardinagem, cozinha industrial, panelas, filtros e bebedouros, lazer (piscinas, guarda-sóis, ombrelones, cadeiras de praia, caixas térmicas), ventiladores e climatizadores.
 
 ## A quem atendemos — "todo mundo é um possível comprador"
@@ -18,7 +19,7 @@ Loja de variedades de grande sortimento (≈990 categorias na loja virtual): má
 > Regra de ouro: **uma mesma peça deve servir aos dois mundos.** Ex.: guarda-sol → "pro seu fim de semana" + "pro seu quiosque/comércio: consulte quantidade".
 
 ## Diferenciais a repetir sempre
-1. **Variedade** — "do parafuso à piscina".
+1. **Variedade** — "mais de 25 mil itens", "do parafuso à piscina".
 2. **Pronta entrega / estoque físico** — a loja existe, pode visitar.
 3. **Atendimento consultivo** — a equipe sabe indicar o produto certo.
 4. **Condições** — parcelamento, preço de loja, atendimento para CNPJ.

@@ -27,4 +27,8 @@
 Ver `estrategia/plano-crescimento-90-dias.md`, `calendario/2026-12_2027-01.md` e `trafego-pago/estrategia-meta-ads.md`.
 
 ## Dados que faltam para a próxima análise
-Total de seguidores, salvamentos e alcance por post, melhores horários (Insights > Público), métricas do TikTok.
+Total de seguidores do Instagram, salvamentos e alcance por post, melhores horários (Insights > Público), métricas do TikTok.
+
+## TikTok (perfil público, coletado em 17/12/2026)
+605 seguidores · 91 vídeos · 1.106 curtidas no total (≈12 por vídeo) · segue 181.
+Leitura: frequência existe, mas os vídeos não prendem. Prioridade: gancho nos 2 primeiros segundos e áudios em alta.

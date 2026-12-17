@@ -24,6 +24,7 @@ window.TQ = {
         seguidoresTotal: null // preencher com o número do perfil
       },
       facebook: { visualizacoes: 262 },
+      tiktok: { seguidores: 605, curtidasTotal: 1106, videos: 91, seguindo: 181, coletadoEm: "2026-12-17" }, // perfil público; ≈12 curtidas por vídeo
       anuncios: { visualizacoes: 5122, investimento: 33.75 },
       posts: [
         { data: "2026-12-16 18:41", titulo: "Reels — sobremesa de Natal", tipo: "reels", pilar: "Dicas & Receitas", views: 257, curtidas: 0, comentarios: 0, compart: 0 },
@@ -63,7 +64,7 @@ window.TQ = {
     { id: 4, titulo: "Posts de Natal/Ano-novo: presentes até R$ 50 / R$ 100", area: "Conteúdo", prioridade: "P1", status: "afazer", prazo: "2026-12-21", resp: "" },
     { id: 5, titulo: "Criar quadro 'Taquetti pra Empresa' (indústria/CNPJ/compra em volume)", area: "Posicionamento", prioridade: "P2", status: "backlog", prazo: "2027-01-05", resp: "" },
     { id: 6, titulo: "Mapear 5 concorrentes e preencher concorrentes/README.md", area: "Estratégia", prioridade: "P2", status: "backlog", prazo: "2027-01-08", resp: "" },
-    { id: 7, titulo: "Abrir conta no TikTok com os mesmos Reels (repost adaptado)", area: "TikTok", prioridade: "P2", status: "backlog", prazo: "2027-01-10", resp: "" },
+    { id: 7, titulo: "TikTok: repostar Reels 3x/semana (hoje 605 seguidores, 91 vídeos, ≈12 curtidas/vídeo)", area: "TikTok", prioridade: "P2", status: "backlog", prazo: "2027-01-10", resp: "" },
     { id: 8, titulo: "Exportar CSV de conteúdo do Meta Business (dez) para metricas/exports/", area: "Métricas", prioridade: "P2", status: "afazer", prazo: "2026-12-22", resp: "" },
     { id: 9, titulo: "Volta às aulas / organização (jan) — pauta e produtos", area: "Conteúdo", prioridade: "P3", status: "backlog", prazo: "2027-01-15", resp: "" },
     { id: 10, titulo: "Público personalizado: engajou com IG 90 dias + lista de clientes", area: "Tráfego", prioridade: "P3", status: "backlog", prazo: "2027-01-05", resp: "" }
@@ -74,6 +75,7 @@ window.TQ = {
     { nome: "Saldo de seguidores/mês", alvo: 600, atual: 142 },
     { nome: "Taxa de engajamento por post (%)", alvo: 3, atual: 0.3 },
     { nome: "Visitas ao perfil/mês", alvo: 4000, atual: 1900 },
+    { nome: "Seguidores no TikTok", alvo: 1500, atual: 605 },
     { nome: "Conversas no WhatsApp via anúncio/mês", alvo: 150, atual: 0 }
   ]
 };

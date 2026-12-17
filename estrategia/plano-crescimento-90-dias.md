@@ -4,7 +4,8 @@
 - Alcance alto e crescendo (18.959 contas, +651%) → **o problema não é ser visto, é converter**.
 - Engajamento por post ≈0,3% e saldo de só +142 seguidores → falta gancho, CTA e motivo para seguir.
 - Posts em rajada (4 no mesmo minuto) → espaçar.
-- TikTok sem rotina → reaproveitar Reels.
+- TikTok: 605 seguidores, 91 vídeos e só 1.106 curtidas no total (≈12/vídeo) → vídeos sem gancho; reaproveitar os Reels com ganchos de tendência.
+- Bio atual do TikTok: "Tem de tudo! Mais de 25 mil itens para você! 📍Linhares-ES / 📲(27) 3264-7500" — boa, padronizar no Instagram.
 
 ## Fases
 | Fase | Período | Foco | Entregas-chave |
@@ -17,7 +18,7 @@
 ```
 Taquetti Variedades 🛒 Tem na Taquetti!
 Casa · Lazer · Obra · Agro · Empresa
-📍 [Cidade] · Pronta entrega · Atendemos CNPJ
++25 mil itens · 📍 Linhares-ES · Atendemos CNPJ
 👇 Ofertas e WhatsApp
 ```
 
