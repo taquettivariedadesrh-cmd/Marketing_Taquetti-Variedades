@@ -10,18 +10,16 @@
 | `fotos/` | Coloque `kit-01.png` … `kit-05.png` (PNG recortado) e rode o render de novo |
 | Canva da usuária | "Kits verão - Qual o seu verão" (6 páginas, stories 1080x1920) |
 
-## Auditoria do Canva (17/12) — preço "De" não confere com a planilha
-O CDC (arts. 30, 31 e 37) exige que o "De" seja o preço praticado de verdade. Divergência = risco com Procon.
+## Preços oficiais (Canva da usuária, ajustados em 17/12 — valem sobre a planilha de 14/12)
+| Kit | De | Desconto | Por (à vista) | 3x sem juros (não pode passar do à vista) | Ajuste necessário no Canva |
+|---|---|---|---|---|---|
+| 01 Praia em família | R$ 870,00 | R$ 121,00 | R$ 749,00 | R$ 249,66 | 3x R$ 249,67 soma R$ 749,01. Rótulo "guarda-sol articulado" → o kit leva **Bagum** + saca-areia (sem rótulo) |
+| 02 Praia prática | R$ 496,00 | R$ 98,10 | R$ 397,90 | R$ 132,63 | 3x R$ 132,64 soma R$ 397,92 |
+| 03 Clube em casa | R$ 2.266,00 | R$ 567,00 | R$ 1.699,00 | R$ 566,33 | 3x R$ 566,34 soma R$ 1.699,02 |
+| 04 Pé na areia | R$ 1.416,90 | R$ 367,00 | **R$ 1.049,90** | R$ 349,96 | O Canva mostra 3 valores: R$ 1.049,00 (Por), R$ 1.049,90 (De − desconto) e R$ 1.049,91 (3x 349,97). Unificar |
+| 05 Churrasco de verão | R$ 1.681,00 | R$ 442,01 | R$ 1.238,99 | R$ 412,99 | 3x R$ 413,00 soma R$ 1.239,00. Ou arredondar o kit para R$ 1.239,00 (desconto R$ 442,00) |
 
-| Kit | Canva "De" / desconto / "Por" | Planilha "De" / desconto / "Por" | Briefing "Por" | Situação |
-|---|---|---|---|---|
-| 01 Praia em família | R$ 870,00 / R$ 121,00 / R$ 749,00 | R$ 800,00 / R$ 51,00 / R$ 749,00 | R$ 749,00 | ⚠️ "De" diverge. Rótulo diz "guarda-sol articulado", mas o kit leva guarda-sol **Bagum** + saca-areia (sem rótulo) |
-| 02 Praia prática | R$ 496,00 / R$ 98,10 / R$ 397,90 | R$ 397,90 / **sem desconto** / R$ 397,90 | R$ 397,90 | 🔴 Planilha não tem desconto nesse kit |
-| 03 Clube em casa | R$ 2.266,00 / R$ 567,00 / R$ 1.699,00 | igual | R$ 1.699,00 | ✅ (só ajustar 3x para R$ 566,33) |
-| 04 Pé na areia | R$ 1.416,90 / R$ 367,00 / **R$ 1.049,00** | R$ 1.386,90 / R$ 336,99 / R$ 1.049,91 | R$ 1.049,91 | ⚠️ "De" diverge e "Por" (1.049,00) não bate com o 3x de R$ 349,97 (= 1.049,91) |
-| 05 Churrasco de verão | R$ 1.681,00 / R$ 442,01 / R$ 1.238,99 | R$ 1.291,00 / R$ 52,01 / R$ 1.238,99 | **R$ 1.239,00** | 🔴 "De" R$ 390 acima da planilha; churrasqueira sem desconto na planilha |
-
-Parcelas: o total parcelado precisa ser igual ao à vista. 3x R$ 132,64 = R$ 397,92 e 3x R$ 566,34 = R$ 1.699,02 → usar **R$ 132,63** e **R$ 566,33**.
+A planilha `Kits_Verao_Consolidado.xlsx` ficou desatualizada nos kits 01, 02, 04 e 05. O "De" precisa ser o preço praticado (CDC arts. 30, 31 e 37): guarde o comprovante dos preços cheios.
 
 ## Melhorias de clareza sugeridas para o Canva
 1. **Nome e número do kit no topo** ("Kit 03 · Clube em casa"): hoje todas as páginas dizem só "Tudo isso", e o cliente não sabe qual kit pedir no WhatsApp.
