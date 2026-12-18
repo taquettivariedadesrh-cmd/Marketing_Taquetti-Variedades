@@ -35,5 +35,5 @@ Gancho em texto na tela: "Quanto custa transformar o quintal num clube? A gente 
 
 ## Pendências antes de publicar
 - [PENDENTE] Trocar **[QUANTIDADE]** pelo estoque real.
-- [PENDENTE] Parcela: 3x R$ 566,33 soma R$ 1.698,99 (o README aponta 3x R$ 566,34 = R$ 1.699,02). Usar o mesmo valor da arte no Canva.
+- Parcela: 3x R$ 566,33 (regra do README: arredondar para baixo, o 3x não passa do à vista). Conferir se o Canva usa o mesmo valor.
 - `trafego-pago/campanha-kits-verao-2026-12.md` chama este kit de "Kit 02"; o número oficial é **Kit 03** (briefing e `kits.js`).
