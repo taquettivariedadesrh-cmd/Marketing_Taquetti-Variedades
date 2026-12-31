@@ -43,11 +43,11 @@ Mesma legenda, música e horário da opção 1.
 
 ---
 
-## ✅ VERSÃO FINAL — narração escolhida (cerca de 30 s)
+## ✅ VERSÃO FINAL — narração escolhida (cerca de 35 s)
 Cenas, textos na tela, legenda, música e horário da opção 1.
 
 1. "2026 foi um ano de grandes desafios. Todos os dias, a gente abria a loja pronto pra encarar mais um."
 2. "Mas o nosso propósito nunca mudou: facilitar o seu dia a dia."
 3. "Pra casa ou pra empresa, do verão à colheita: obrigada a você, que lembrou da Taquetti."
 4. "E a cada colaborador que dedicou seu tempo e esforço: sem vocês, nada seria possível."
-5. "Que 2027 seja ainda mais abençoado. Feliz Ano Novo!"
+5. "Que 2027 seja ainda mais abençoado pra todos nós. E que a gente continue junto: precisou, já sabe, tem na Taquetti. Feliz Ano Novo!"
