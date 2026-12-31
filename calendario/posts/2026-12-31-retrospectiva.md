@@ -1,0 +1,29 @@
+# Retrospectiva 2026 — Reels (31/12)
+
+**Pilar:** Bastidores & Prova social · **Formato:** Reels vertical, cerca de 30 s, narração + imagens do ano
+
+| # | Tempo | Imagem | Narração | Texto na tela |
+|---|---|---|---|---|
+| 1 | 0–5 s | Porta da loja abrindo | "2026 foi um ano de grandes desafios. Cada dia que a loja abria, era um novo." | 365 dias. Um propósito. |
+| 2 | 5–10 s | Equipe atendendo no balcão | "Mas o nosso propósito nunca mudou: facilitar o seu dia a dia." | Facilitar o seu dia a dia |
+| 3 | 10–17 s | Cortes rápidos: produto de casa, piscina, ferramenta, agrícola | "Pra casa ou pra empresa, do verão à colheita: obrigada a você, que lembrou da Taquetti." | Do verão à colheita |
+| 4 | 17–24 s | Rostos da equipe, sorrindo | "E a cada colaborador que dedicou seu tempo e esforço: sem vocês, nada seria possível." | Obrigada, equipe! |
+| 5 | 24–30 s | Equipe reunida acenando → logo | "Que 2027 seja ainda mais abençoado. Feliz Ano Novo!" | Feliz 2027! + logo |
+
+**Música:** instrumental emocionante, baixa sob a voz, crescendo na cena 5.
+
+## Legenda
+365 dias, muitos desafios e um só propósito: facilitar o seu dia a dia. 💛
+
+Do verão à colheita, pra sua casa e pra sua empresa: obrigada a cada cliente que lembrou da Taquetti em 2026.
+E à nossa equipe, que fez tudo acontecer: sem vocês, nada seria possível.
+
+Que 2027 seja ainda mais abençoado! ✨
+
+Marca aqui quem fez parte do seu 2026 👇
+
+#taquettivariedades #retrospectiva2026 #feliz2027 #gratidao #temnataquetti
+
+**Horário sugerido:** hoje, 31/12, às 12h, antes de o pessoal sair para a virada.
+
+**TikTok:** mesmo vídeo, abrindo direto com o texto "365 dias em 30 segundos".
