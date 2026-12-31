@@ -43,11 +43,13 @@ Mesma legenda, música e horário da opção 1.
 
 ---
 
-## ✅ VERSÃO FINAL — narração escolhida (cerca de 35 s)
-Cenas, textos na tela, legenda, música e horário da opção 1.
+## ✅ VERSÃO FINAL — usar esta (cerca de 35 s)
+Legenda, música e horário da opção 1.
 
-1. "2026 foi um ano de grandes desafios. Todos os dias, a gente abria a loja pronto pra encarar mais um."
-2. "Mas o nosso propósito nunca mudou: facilitar o seu dia a dia."
-3. "Pra casa ou pra empresa, do verão à colheita: obrigada a você, que lembrou da Taquetti."
-4. "E a cada colaborador que dedicou seu tempo e esforço: sem vocês, nada seria possível."
-5. "Que 2027 seja ainda mais abençoado pra todos nós. E que a gente continue junto: precisou, já sabe, tem na Taquetti. Feliz Ano Novo!"
+| # | Tempo | Imagem | Narração | Texto na tela |
+|---|---|---|---|---|
+| 1 | 0–6 s | Porta da loja abrindo | "2026 foi um ano de grandes desafios. Todos os dias, a gente abria a loja pronto pra encarar mais um." | 365 dias. Um propósito. |
+| 2 | 6–10 s | Equipe atendendo no balcão | "Mas o nosso propósito nunca mudou: facilitar o seu dia a dia." | Facilitar o seu dia a dia |
+| 3 | 10–17 s | Cortes rápidos: casa, piscina, ferramenta, agrícola | "Pra casa ou pra empresa, do verão à colheita: obrigada a você, que lembrou da Taquetti." | Do verão à colheita |
+| 4 | 17–24 s | Rostos da equipe, sorrindo | "E a cada colaborador que dedicou seu tempo e esforço: sem vocês, nada seria possível." | Obrigada, equipe! |
+| 5 | 24–35 s | Equipe reunida acenando → logo | "Que 2027 seja ainda mais abençoado pra todos nós. E que a gente continue junto: precisou, já sabe, tem na Taquetti. Feliz Ano Novo!" | Seguimos juntos em 2027 💛 + logo |
