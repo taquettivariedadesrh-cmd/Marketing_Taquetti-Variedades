@@ -40,3 +40,14 @@ Mesma legenda, música e horário da opção 1.
 | 3 | 12–21 s | Clientes e produtos de casa, piscina, ferramenta, agrícola | "Teve quem veio comprar pra casa e teve quem veio comprar pra empresa. Do verão à colheita, você lembrou da gente. Muito obrigada!" | Do verão à colheita, obrigada! |
 | 4 | 21–29 s | Rostos da equipe | "E obrigada a cada colaborador, que dedicou seu tempo e esforço pra fazer tudo isso acontecer. Sem vocês, nada seria possível." | Obrigada, equipe! |
 | 5 | 29–35 s | Equipe reunida acenando → logo | "Que 2027 seja ainda mais abençoado pra todos nós. Feliz Ano Novo!" | Feliz 2027! + logo |
+
+---
+
+## ✅ VERSÃO FINAL — narração escolhida (cerca de 30 s)
+Cenas, textos na tela, legenda, música e horário da opção 1.
+
+1. "2026 foi um ano de grandes desafios. Todos os dias, a gente abria a loja pronto pra encarar mais um."
+2. "Mas o nosso propósito nunca mudou: facilitar o seu dia a dia."
+3. "Pra casa ou pra empresa, do verão à colheita: obrigada a você, que lembrou da Taquetti."
+4. "E a cada colaborador que dedicou seu tempo e esforço: sem vocês, nada seria possível."
+5. "Que 2027 seja ainda mais abençoado. Feliz Ano Novo!"
